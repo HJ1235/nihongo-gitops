@@ -21,6 +21,6 @@ spec:
         - containerPort: 8080
         envFrom:
         - configMapRef:
-            name: nihongo-config
+            name: nihongo-backend-config
         - secretRef:
-            name: nihongo-secret
+            name: nihongo-backend-secret
